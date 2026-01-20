@@ -1,0 +1,10 @@
+*{
+    background-color: azure;
+}
+div{
+    
+    height: 50px;
+    width: 50px;
+    background-color: cadetblue;
+    border-radius: 50px;
+}
